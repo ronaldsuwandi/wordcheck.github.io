@@ -1,0 +1,16 @@
+<!-- Copied from Tools/icon.svg in the app repo, with rounded corners (rx) added. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>Word Check</title>
+  <defs>
+    <linearGradient id="azure" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3AA0FF"/>
+      <stop offset="1" stop-color="#0F62D6"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="230" fill="url(#azure)"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M672 672 812 812" stroke="#FFD23F" stroke-width="104"/>
+    <circle cx="462" cy="462" r="270" fill="#0C2F7A" stroke="#FFD23F" stroke-width="72"/>
+    <path d="M324 376 390 552 462 396 534 552 600 376" stroke="#FFFFFF" stroke-width="74"/>
+  </g>
+</svg>

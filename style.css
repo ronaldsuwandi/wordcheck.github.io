@@ -147,8 +147,3 @@ footer a { color: var(--ink-soft); }
 @media (max-width: 760px) {
   section { padding: 56px 0; }
 }
-
-/* Coming-soon page: the hero fills the screen above the footer. */
-body.soon { min-height: 100vh; display: flex; flex-direction: column; }
-body.soon .hero { flex: 1; display: grid; place-items: center; }
-body.soon .tagline { margin: 0 auto; }
